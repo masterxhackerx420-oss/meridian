@@ -1,0 +1,17 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meridian</title>
+<p>Paste the published Meridian link. Chrome can then install it from the menu.</p>
+<form>
+  <input name="url" type="url" required placeholder="https://" style="min-height:44px;width:100%">
+  <button type="submit" style="min-height:44px">Open Meridian</button>
+</form>
+<script>
+  document.querySelector("form").addEventListener("submit", (event) => {
+    event.preventDefault()
+    const url = new URL(event.target.url.value)
+    if (url.protocol !== "https:" && url.protocol !== "http:") return
+    location.href = url.toString()
+  })
+</script>

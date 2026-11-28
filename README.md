@@ -1,24 +1,16 @@
 # Meridian
 
-An installable world atlas.
+World atlas. Color countries by a measure, open one for its record, and read the last 24 hours of headlines.
 
-Color every country by life expectancy, GDP per person, density, internet use, renewable energy, unemployment, health spending, urban population, or total population. Open a country for its record, neighbors, and this week's headlines.
+## Download an installer
 
-## Install
+The app's Install button builds a file for the site you are on. Use that when the app is published. These copies in the repo ask you to paste that published link, then they install Meridian.
 
-Publish the app, then install that build. It runs on Android, Mac, Windows, and Linux. There is no separate store package and no account.
+| System | File | What to do |
+| --- | --- | --- |
+| Linux | [install/linux/install.sh](install/linux/install.sh) | `sh install.sh` then paste the link. Meridian appears in the application menu. The website also offers `meridian.deb`. |
+| Mac | [install/macos/Meridian.command](install/macos/Meridian.command) | Double-click. It asks for the link and puts Meridian.app in Applications. The website also offers `Meridian-mac.zip`. |
+| Windows | [install/windows/Install-Meridian.ps1](install/windows/Install-Meridian.ps1) | Right-click, Run with PowerShell, or run `Install-Meridian.cmd`. Shortcuts land on the Desktop and in Start. The website also offers `Meridian-windows.zip`. |
+| Android | [install/android/Open-Meridian.html](install/android/Open-Meridian.html) | Open the file in Chrome, paste the link, then use the Chrome menu and choose Install app. This is not a Play Store APK. |
 
-- **Android** — Open Meridian in Chrome. Menu, then Install app or Add to Home screen.
-- **Mac** — Chrome or Edge: use the install icon in the address bar. Safari: Share, then Add to Dock.
-- **Windows** — Chrome or Edge: menu, then Install Meridian. It shows up in the Start menu.
-- **Linux** — Chrome or Edge: menu, then Install Meridian. It lands in your app list.
-
-Inside the app, Install walks through the same steps and uses the browser install prompt when the device offers one. Share copies the link or opens the system share sheet for a social post.
-
-## What you are looking at
-
-Country figures are the latest World Bank value in 2018–2023 for each country. Headlines are fetched live from Google News when a country is opened. The map uses Natural Earth country shapes, pan and zoom, a quantile legend, and a side panel for the selected country.
-
-## Develop
-
-The published Meridian build is the installable app. This repository is the public project page for that atlas.
+There is no store account. Linux, Mac, and Windows get a launcher that opens the published atlas. Android installs from Chrome.
