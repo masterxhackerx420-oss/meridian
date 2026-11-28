@@ -1,6 +1,12 @@
+<p align="center">
+  <img src="cover.jpg" alt="Meridian, a world atlas" width="100%">
+</p>
+
 # Meridian
 
-World atlas. Color countries by a measure, open one for its record, and read the last 24 hours of headlines.
+Meridian is an installable world atlas. Color countries by a measure, open one for its record, and pull the last 24 hours of headlines.
+
+Click a country on the map, or search for its name. The side panel opens that country and loads headlines from the last 24 hours at the top. The United States is one shape, so click it for national headlines. State borders are not drawn.
 
 ## Download an installer
 
